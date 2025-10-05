@@ -1,0 +1,318 @@
+{
+    "datas": {
+        "data_inicio": "2024-05-01",
+        "data_fim": "2024-06-01",
+        "descricao": "Configure as datas de início e fim para coleta de dados (formato: YYYY-MM-DD)"
+    },
+    "campos": {
+        "posse_de_bola": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "gols_esperados": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "grandes_chances": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "chutes_totais": {
+            "ALL": true,
+            "1ST": true,
+            "2ND": false
+        },
+        "defesas_goleiro": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "escanteios": {
+            "ALL": true,
+            "1ST": false,
+            "2ND": false
+        },
+        "faltas": {
+            "ALL": true,
+            "1ST": false,
+            "2ND": false
+        },
+        "passes": {
+            "ALL": true,
+            "1ST": false,
+            "2ND": false
+        },
+        "desarmes": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "tiros_livres": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "cartoes_amarelos": {
+            "ALL": true,
+            "1ST": false,
+            "2ND": false
+        },
+        "cartoes_vermelhos": {
+            "ALL": true,
+            "1ST": false,
+            "2ND": false
+        },
+        "chutes_no_gol": {
+            "ALL": true,
+            "1ST": true,
+            "2ND": false
+        },
+        "na_trave": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "chutes_pra_fora": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "chutes_bloqueados": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "chutes_dentro_area": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "chutes_fora_area": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "grandes_chances_convertidas": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "grandes_chances_perdidas": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "passes_em_profundidade": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "toques_na_area": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "faltas_sofridas_terco_final": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "passes_certos": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "laterais": {
+            "ALL": true,
+            "1ST": true,
+            "2ND": true
+        },
+        "entradas_terco_final": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "fase_terco_final": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "bolas_longas": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "cruzamentos": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "duelos_ganhos": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "desapossado": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "duelos_terrestres": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "duelos_aereos": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "dribles": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "desarmes_ganhos": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "interceptacoes": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "recuperacoes": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "cortes": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "erros_que_levaram_chute": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "gols_evitados": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "defesas_dificeis": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "socos": {
+            "ALL": false,
+            "1ST": false,
+            "2ND": false
+        },
+        "tiros_de_meta": {
+            "ALL": true,
+            "1ST": true,
+            "2ND": false
+        },
+        "impedimentos": {
+            "ALL": true,
+            "1ST": false,
+            "2ND": false
+        }
+    },
+    "mapeamento": {
+        "ballPossession": "posse_de_bola",
+        "expectedGoals": "gols_esperados",
+        "bigChanceCreated": "grandes_chances",
+        "totalShotsOnGoal": "chutes_totais",
+        "goalkeeperSaves": "defesas_goleiro",
+        "cornerKicks": "escanteios",
+        "fouls": "faltas",
+        "passes": "passes",
+        "totalTackle": "desarmes",
+        "freeKicks": "tiros_livres",
+        "yellowCards": "cartoes_amarelos",
+        "redCards": "cartoes_vermelhos",
+        "shotsOnGoal": "chutes_no_gol",
+        "hitWoodwork": "na_trave",
+        "shotsOffGoal": "chutes_pra_fora",
+        "blockedScoringAttempt": "chutes_bloqueados",
+        "totalShotsInsideBox": "chutes_dentro_area",
+        "totalShotsOutsideBox": "chutes_fora_area",
+        "bigChanceScored": "grandes_chances_convertidas",
+        "bigChanceMissed": "grandes_chances_perdidas",
+        "accurateThroughBall": "passes_em_profundidade",
+        "touchesInOppBox": "toques_na_area",
+        "fouledFinalThird": "faltas_sofridas_terco_final",
+        "accuratePasses": "passes_certos",
+        "throwIns": "laterais",
+        "finalThirdEntries": "entradas_terco_final",
+        "finalThirdPhaseStatistic": "fase_terco_final",
+        "accurateLongBalls": "bolas_longas",
+        "accurateCross": "cruzamentos",
+        "duelWonPercent": "duelos_ganhos",
+        "dispossessed": "desapossado",
+        "groundDuelsPercentage": "duelos_terrestres",
+        "aerialDuelsPercentage": "duelos_aereos",
+        "dribblesPercentage": "dribles",
+        "wonTacklePercent": "desarmes_ganhos",
+        "interceptionWon": "interceptacoes",
+        "ballRecovery": "recuperacoes",
+        "totalClearance": "cortes",
+        "errorsLeadToShot": "erros_que_levaram_chute",
+        "goalsPrevented": "gols_evitados",
+        "diveSaves": "defesas_dificeis",
+        "punches": "socos",
+        "goalKicks": "tiros_de_meta",
+        "offsides": "impedimentos"
+    },
+    "analise_padroes": {
+        "ativo": true,
+        "min_ocorrencias": 5,
+        "combinacoes": [
+            2,
+            3
+        ],
+        "metricas": {
+            "ESCANTEIOS": {
+                "coluna": "ESCANTEIOS",
+                "ativo": true,
+                "faixas": [
+                    0,
+                    3,
+                    6,
+                    9
+                ],
+                "nome_curto": "ESC_TOTAL"
+            },
+            "CARTOES_TOTAL": {
+                "coluna": "CARTOES_TOTAL",
+                "ativo": true,
+                "faixas": [
+                    0,
+                    3,
+                    6,
+                    9,
+                    12
+                ],
+                "nome_curto": "CART_TOTAL"
+            },
+            "Total_Gols_Jogo": {
+                "coluna": "Total Gols Jogo",
+                "ativo": true,
+                "faixas": [
+                    0,
+                    3,
+                    6
+                ],
+                "nome_curto": "GOLS_TOTAL"
+            }
+        }
+    }
+}
